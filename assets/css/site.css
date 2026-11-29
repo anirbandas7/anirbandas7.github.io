@@ -381,6 +381,9 @@ p { margin: 0 0 1em; }
 .intro__role { color: var(--muted); font-size: 1.05rem; margin: 0 0 0.85rem; max-width: 44em; }
 .intro__role strong { color: var(--accent); font-weight: 600; }
 .intro__bio { margin: -0.55rem 0 1rem; font-size: 0.98rem; font-style: italic; color: var(--muted); }
+/* contact details under the intro only where the sidebar is tucked away */
+.intro__contact { display: none; }
+@media (max-width: 64rem) { .intro__contact { display: block; margin: 1.1rem 0 0.4rem; max-width: 30rem; } }
 /* the sidebar already shows role and employer; keep this line only where the sidebar is tucked away */
 @media (min-width: 64.01rem) { .intro__role { display: none; } .intro__bio { margin-top: 0.15rem; } }
 .intro__about, .intro__about.prose { max-width: none; margin: 0 0 0.85rem; font-size: 1rem; line-height: 1.62; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
